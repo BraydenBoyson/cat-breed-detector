@@ -1,0 +1,49 @@
+train: /home/nvidia07/cat-breed-detector/data/images/train
+val: /home/nvidia07/cat-breed-detector/data/images/val
+
+nc: 44
+names:
+  - Abyssinian
+  - American Curl
+  - American Short Hair
+  - Balinese
+  - Bengal
+  - Birman
+  - Bombay
+  - British
+  - Burmese
+  - Calico
+  - Chartreux
+  - Cornish Rex
+  - Devon Rex
+  - Dilute Tortoiseshell
+  - Domestic Long Hair
+  - Domestic Medium Hair
+  - Domestic Short Hair
+  - Egyptian
+  - Havana
+  - Himalayan
+  - Japanese Bobtail
+  - Korat
+  - Maine
+  - Manx
+  - Munchkin
+  - Norwegian Forest Cat
+  - Ocicat
+  - Oriental Short Hair
+  - Oriental Tabby
+  - Persian
+  - Pixiebob
+  - Ragamuffin
+  - Ragdoll
+  - Russian Blue
+  - Scottish Fold
+  - Selkirk Rex
+  - Siamese
+  - Siberian
+  - Silver
+  - Snowshoe
+  - Sphynx
+  - Tabby
+  - Turkish Angora
+  - Turkish Van
